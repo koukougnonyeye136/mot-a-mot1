@@ -1,0 +1,8 @@
+Mot à mot : dossier pour Netlify Drop, puis PWABuilder
+
+1. Glisse ce dossier entier sur https://app.netlify.com/drop : tu obtiens une adresse en https.
+2. Colle cette adresse sur https://www.pwabuilder.com, puis demande le paquet Android pour obtenir l'APK.
+
+Fichiers : index.html (le jeu), manifest.json (nom, couleurs, icônes), sw.js (marche sans connexion
+après la première ouverture), icônes 192 et 512 px (normales et « maskable »), apple-touch-icon.png.
+Le bouton « Afficher le sens des mots » ne marche que dans Claude : ici, il reste grisé.

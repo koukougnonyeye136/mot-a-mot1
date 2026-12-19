@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Mot à mot",
+  "short_name": "Mot à mot",
+  "description": "Jeu de mots en français à deux joueurs ou contre l'ordinateur : change des lettres pour former un nouveau mot en 30 secondes.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b3a40",
+  "theme_color": "#0b3a40",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
